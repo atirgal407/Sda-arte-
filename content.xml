@@ -1,0 +1,660 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE ode SYSTEM "content.dtd">
+<ode xmlns="http://www.intef.es/xsd/ode" version="2.0">
+<userPreferences>
+  <userPreference>
+    <key>theme</key>
+    <value>base</value>
+  </userPreference>
+</userPreferences>
+<odeResources>
+  <odeResource>
+    <key>odeId</key>
+    <value>20260519110559UHKV93</value>
+  </odeResource>
+  <odeResource>
+    <key>odeVersionId</key>
+    <value>20260519110559BBFIFY</value>
+  </odeResource>
+  <odeResource>
+    <key>exe_version</key>
+    <value>4.0.0</value>
+  </odeResource>
+</odeResources>
+<odeProperties>
+  <odeProperty>
+    <key>pp_title</key>
+    <value>“Expresividad y creatividad en el arte contemporáneo”</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_subtitle</key>
+    <value>Guía de producto final</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_author</key>
+    <value>Ana Tiravit</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_lang</key>
+    <value>es</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_license</key>
+    <value>creative commons: attribution - share alike 4.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_licenseUrl</key>
+    <value>https://creativecommons.org/licenses/by-sa/4.0/</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_theme</key>
+    <value>base</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_exelearning_version</key>
+    <value>v4.0.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_modified</key>
+    <value>1779086202092</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addExeLink</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addPagination</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addSearchBox</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addAccessibilityToolbar</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addMathJax</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>exportSource</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_globalFont</key>
+    <value>default</value>
+  </odeProperty>
+</odeProperties>
+<odeNavStructures>
+<odeNavStructure>
+  <odePageId>page-1779085030408-x7a4nshcg</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Presentación y descripción del proyecto</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Presentación y descripción del proyecto</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1779085030408-x7a4nshcg</odePageId>
+      <odeBlockId>block-1779085151156-w727o2h3z</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1779085030408-x7a4nshcg</odePageId>
+          <odeBlockId>block-1779085151156-w727o2h3z</odeBlockId>
+          <odeIdeviceId>idevice-1779085151153-wyjlpnb97</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>En esta situación de aprendizaje el alumnado explorará el concepto de expresividad y creatividad en el arte contemporáneo mediante el análisis de obras, la investigación guiada y la producción de una obra propia.</p>
+<p>A lo largo del proyecto, el alumnado trabajará de forma progresiva diferentes competencias artísticas, digitales y personales, culminando en la creación de una obra visual original acompañada de una breve justificación reflexiva.</p>
+<p>El enfoque metodológico será activo, basado en proyectos, integrando trabajo cooperativo, investigación y creación artística, atendiendo a los principios del Diseño Universal para el Aprendizaje (DUA), ofreciendo múltiples formas de representación, acción y expresión.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779085151153-wyjlpnb97","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>En esta situación de aprendizaje el alumnado explorará el concepto de expresividad y creatividad en el arte contemporáneo mediante el análisis de obras, la investigación guiada y la producción de una obra propia.</p>\n<p>A lo largo del proyecto, el alumnado trabajará de forma progresiva diferentes competencias artísticas, digitales y personales, culminando en la creación de una obra visual original acompañada de una breve justificación reflexiva.</p>\n<p>El enfoque metodológico será activo, basado en proyectos, integrando trabajo cooperativo, investigación y creación artística, atendiendo a los principios del Diseño Universal para el Aprendizaje (DUA), ofreciendo múltiples formas de representación, acción y expresión.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1779085048671-wbgvu0ao5</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Información sobre protección de datos</pageName>
+  <odeNavStructureOrder>2</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Información sobre protección de datos</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1779085048671-wbgvu0ao5</odePageId>
+      <odeBlockId>block-1779180375805-16mnp6l1p</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1779085048671-wbgvu0ao5</odePageId>
+          <odeBlockId>block-1779180375805-16mnp6l1p</odeBlockId>
+          <odeIdeviceId>idevice-1779180375804-y0vw98vgd</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><img src="{{context_path}}/content/resources/Infografía_page-0001.jpg" /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779180375804-y0vw98vgd","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><img src=\"{{context_path}}/content/resources/Infografía_page-0001.jpg\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1779085055981-o9i0nx2h9</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Descripción del producto final</pageName>
+  <odeNavStructureOrder>3</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Descripción del producto final</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1779085055981-o9i0nx2h9</odePageId>
+      <odeBlockId>block-1779085216304-98qmfklne</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1779085055981-o9i0nx2h9</odePageId>
+          <odeBlockId>block-1779085216304-98qmfklne</odeBlockId>
+          <odeIdeviceId>idevice-1779085216302-wfjz639ay</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>El alumnado deberá elaborar:</p>
+<p>🖼️ Una obra artística original (dibujo, pintura, collage, técnica mixta o digital) que represente un concepto emocional o abstracto (por ejemplo: identidad, miedo, alegría, conflicto, libertad).</p>
+<p>Además, deberá incluir:</p>
+<p>Memoria justificativa breve (300–500 palabras):</p>
+<p><br />Idea conceptual</p>
+<p><br />Influencias artísticas</p>
+<p><br />Técnicas utilizadas</p>
+<p><br />Proceso creativo</p>
+<p><br />Reflexión personal</p>
+<p><br />Presentación oral o digital (opcional):</p>
+<p><br />Explicación de la obra al grupo<br /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779085216302-wfjz639ay","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>El alumnado deberá elaborar:</p>\n<p>🖼️ Una obra artística original (dibujo, pintura, collage, técnica mixta o digital) que represente un concepto emocional o abstracto (por ejemplo: identidad, miedo, alegría, conflicto, libertad).</p>\n<p>Además, deberá incluir:</p>\n<p>Memoria justificativa breve (300–500 palabras):</p>\n<p><br />Idea conceptual</p>\n<p><br />Influencias artísticas</p>\n<p><br />Técnicas utilizadas</p>\n<p><br />Proceso creativo</p>\n<p><br />Reflexión personal</p>\n<p><br />Presentación oral o digital (opcional):</p>\n<p><br />Explicación de la obra al grupo<br /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1779085065672-hd6ezupqt</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Herramientas de curación de contenidos</pageName>
+  <odeNavStructureOrder>4</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Herramientas de curación de contenidos</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1779085065672-hd6ezupqt</odePageId>
+      <odeBlockId>block-1779085227643-pjvpg2b46</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1779085065672-hd6ezupqt</odePageId>
+          <odeBlockId>block-1779085227643-pjvpg2b46</odeBlockId>
+          <odeIdeviceId>idevice-1779085227642-s3opcp0cx</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><a href="https://padlet.com/atirgal407/expresividad-y-creatividad-en-el-arte-contemporaneo-e5mq8d8e9gxdp8dd" title="">Padlet</a></p>
+<p><a href="https://www.symbaloo.com/shared/AAAAA_xKAaYAA41_W3RrOA==" title="">Symbaloo</a></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779085227642-s3opcp0cx","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><a href=\"https://padlet.com/atirgal407/expresividad-y-creatividad-en-el-arte-contemporaneo-e5mq8d8e9gxdp8dd\" title=\"\">Padlet</a></p>\n<p><a href=\"https://www.symbaloo.com/shared/AAAAA_xKAaYAA41_W3RrOA==\" title=\"\">Symbaloo</a></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1779085077214-yez9qag2v</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Línea temporal de actividades y tareas</pageName>
+  <odeNavStructureOrder>5</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Línea temporal de actividades y tareas</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1779085077214-yez9qag2v</odePageId>
+      <odeBlockId>block-1779181400957-19xkm6k6y</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1779085077214-yez9qag2v</odePageId>
+          <odeBlockId>block-1779181400957-19xkm6k6y</odeBlockId>
+          <odeIdeviceId>idevice-1779181400955-oxx3qkmql</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><img src="{{context_path}}/content/resources/Cronograma (1).png" /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779181400955-oxx3qkmql","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><img src=\"{{context_path}}/content/resources/Cronograma (1).png\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1779085084837-6czcqpuki</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Criterios de evaluación asociados</pageName>
+  <odeNavStructureOrder>6</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Criterios de evaluación asociados</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1779085084837-6czcqpuki</odePageId>
+      <odeBlockId>block-1779085437267-1kppb8i5d</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1779085084837-6czcqpuki</odePageId>
+          <odeBlockId>block-1779085437267-1kppb8i5d</odeBlockId>
+          <odeIdeviceId>idevice-1779085437266-x27dbnocl</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Comprende y analiza obras artísticas.</p>
+<p><br />Aplica conceptos de expresividad en su producción.</p>
+<p><br />Desarrolla creatividad en su obra.</p>
+<p><br />Utiliza adecuadamente técnicas artísticas.</p>
+<p><br />Presenta un proceso de trabajo ordenado.</p>
+<p><br />Argumenta de forma coherente su obra.</p>
+<p><br />Participa activamente en el proceso de aprendizaje.</p>
+<p><br />Utiliza herramientas digitales de forma responsable.<br /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779085437266-x27dbnocl","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Comprende y analiza obras artísticas.</p>\n<p><br />Aplica conceptos de expresividad en su producción.</p>\n<p><br />Desarrolla creatividad en su obra.</p>\n<p><br />Utiliza adecuadamente técnicas artísticas.</p>\n<p><br />Presenta un proceso de trabajo ordenado.</p>\n<p><br />Argumenta de forma coherente su obra.</p>\n<p><br />Participa activamente en el proceso de aprendizaje.</p>\n<p><br />Utiliza herramientas digitales de forma responsable.<br /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1779085091931-ktpdl8ffk</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Instrumentos de evaluación</pageName>
+  <odeNavStructureOrder>7</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Instrumentos de evaluación</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1779085091931-ktpdl8ffk</odePageId>
+      <odeBlockId>block-1779181438105-zlkyn7dxs</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1779085091931-ktpdl8ffk</odePageId>
+          <odeBlockId>block-1779181438105-zlkyn7dxs</odeBlockId>
+          <odeIdeviceId>idevice-1779181438104-onkqi8xlp</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><img src="{{context_path}}/content/resources/Ejemplo de rúbrica (1)_page-0001.jpg" /><img src="{{context_path}}/content/resources/Diana (1).png" /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779181438104-onkqi8xlp","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><img src=\"{{context_path}}/content/resources/Ejemplo de rúbrica (1)_page-0001.jpg\" /><img src=\"{{context_path}}/content/resources/Diana (1).png\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1779085103682-ntxe2noaz</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Guía didáctica</pageName>
+  <odeNavStructureOrder>8</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Guía didáctica</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1779085103682-ntxe2noaz</odePageId>
+      <odeBlockId>block-1779085603037-6vdumvu7q</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1779085103682-ntxe2noaz</odePageId>
+          <odeBlockId>block-1779085603037-6vdumvu7q</odeBlockId>
+          <odeIdeviceId>idevice-1779085603035-aiqdbpnjq</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><strong>Esta unidad está dirigida a alumnado de Educación Secundaria </strong></p>
+<p><strong>Área: Educación Plástica, Visual y Audiovisual / Dibujo Artístico</strong></p>
+<p><br /><strong>Duración</strong>: 8–10 sesiones</p>
+<p><br /><strong>Metodología</strong>: Aprendizaje basado en proyectos + aprendizaje cooperativo</p>
+<p><br /><strong>Espacios:</strong> Aula, aula TIC, trabajo autónomo</p>
+<p><br /><strong>Agrupamientos</strong>: Individual, parejas y grupos pequeños</p>
+<p><br /><strong>Objetivos:</strong></p>
+<p><br />Comprender el concepto de expresividad en el arte.</p>
+<p><br />Analizar obras contemporáneas.</p>
+<p><br />Desarrollar creatividad en la producción artística.</p>
+<p><br />Utilizar herramientas digitales para investigar y presentar contenidos.</p>
+<p><br />Reflexionar sobre el propio proceso de aprendizaje.</p>
+<p><br /><strong>Atención a la diversidad (DUA):</strong></p>
+<p><br />Múltiples formatos de contenido (texto, imagen, vídeo).</p>
+<p><br />Opciones de elección en el producto final.</p>
+<p><br />Andamiaje progresivo.</p>
+<p><br />Apoyo visual y organizadores gráficos.</p>
+<p><img src="{{context_path}}/content/resources/mceclip0.png" /></p>
+<p><br /></p>
+<p>Para ver el documento completo <a href="https://docs.google.com/document/d/1gRuuFuyJtiI_QEn9OMe9kZlQbRiSdwfkIlWCHl1TMuM/edit?tab=t.0#heading=h.v3kpl8zcktok" title="">pincha el enlace</a></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779085603035-aiqdbpnjq","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><strong>Esta unidad está dirigida a alumnado de Educación Secundaria </strong></p>\n<p><strong>Área: Educación Plástica, Visual y Audiovisual / Dibujo Artístico</strong></p>\n<p><br /><strong>Duración</strong>: 8–10 sesiones</p>\n<p><br /><strong>Metodología</strong>: Aprendizaje basado en proyectos + aprendizaje cooperativo</p>\n<p><br /><strong>Espacios:</strong> Aula, aula TIC, trabajo autónomo</p>\n<p><br /><strong>Agrupamientos</strong>: Individual, parejas y grupos pequeños</p>\n<p><br /><strong>Objetivos:</strong></p>\n<p><br />Comprender el concepto de expresividad en el arte.</p>\n<p><br />Analizar obras contemporáneas.</p>\n<p><br />Desarrollar creatividad en la producción artística.</p>\n<p><br />Utilizar herramientas digitales para investigar y presentar contenidos.</p>\n<p><br />Reflexionar sobre el propio proceso de aprendizaje.</p>\n<p><br /><strong>Atención a la diversidad (DUA):</strong></p>\n<p><br />Múltiples formatos de contenido (texto, imagen, vídeo).</p>\n<p><br />Opciones de elección en el producto final.</p>\n<p><br />Andamiaje progresivo.</p>\n<p><br />Apoyo visual y organizadores gráficos.</p>\n<p><img src=\"{{context_path}}/content/resources/mceclip0.png\" /></p>\n<p><br /></p>\n<p>Para ver el documento completo <a href=\"https://docs.google.com/document/d/1gRuuFuyJtiI_QEn9OMe9kZlQbRiSdwfkIlWCHl1TMuM/edit?tab=t.0#heading=h.v3kpl8zcktok\" title=\"\">pincha el enlace</a></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1779085112260-l98uzh05s</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Créditos</pageName>
+  <odeNavStructureOrder>9</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Créditos</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1779085112260-l98uzh05s</odePageId>
+      <odeBlockId>block-1779085711764-biut1huhh</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1779085112260-l98uzh05s</odePageId>
+          <odeBlockId>block-1779085711764-biut1huhh</odeBlockId>
+          <odeIdeviceId>idevice-1779085711762-sti2fcb4n</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><strong>Autoría</strong><br /><strong>Autora:</strong> Ana Tiravit<br /><strong>Título del proyecto: </strong>Expresividad y creatividad en el arte contemporáneo<br /><strong>Etapa educativa:</strong> Educación Secundaria<br /><strong>Materia: </strong>Educación Plástica, Visual y Audiovisual / Dibujo Artístico</p>
+<p><strong>Descripción del recurso</strong><br />Este recurso educativo forma parte de una Situación de Aprendizaje centrada en el desarrollo de la expresividad y la creatividad en el arte contemporáneo.</p>
+<p>A través del análisis de obras artísticas, la investigación guiada y la creación de una producción propia, el alumnado trabajará competencias artísticas, digitales y personales mediante una metodología activa basada en proyectos y aprendizaje cooperativo.</p>
+<p>El producto final consiste en la realización de una obra artística original acompañada de una memoria justificativa reflexiva sobre el proceso creativo desarrollado.</p>
+<p>Este recurso se comparte bajo licencia Creative Commons Reconocimiento-NoComercial-Compartir Igual 4.0 Internacional (CC BY-NC-SA 4.0).</p>
+<p>Esto permite compartir y adaptar el material siempre que:</p>
+<p>Se reconozca la autoría.<br />No exista un uso comercial.<br />Las obras derivadas se compartan bajo la misma licencia.</p>
+<p><a href="https://drive.google.com/file/d/1ne2JFBTUDZGON-rE0urJqfx2idl4Excu/view?usp=sharing" title="">Archivo descargable y editable</a></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779085711762-sti2fcb4n","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><strong>Autoría</strong><br /><strong>Autora:</strong> Ana Tiravit<br /><strong>Título del proyecto: </strong>Expresividad y creatividad en el arte contemporáneo<br /><strong>Etapa educativa:</strong> Educación Secundaria<br /><strong>Materia: </strong>Educación Plástica, Visual y Audiovisual / Dibujo Artístico</p>\n<p><strong>Descripción del recurso</strong><br />Este recurso educativo forma parte de una Situación de Aprendizaje centrada en el desarrollo de la expresividad y la creatividad en el arte contemporáneo.</p>\n<p>A través del análisis de obras artísticas, la investigación guiada y la creación de una producción propia, el alumnado trabajará competencias artísticas, digitales y personales mediante una metodología activa basada en proyectos y aprendizaje cooperativo.</p>\n<p>El producto final consiste en la realización de una obra artística original acompañada de una memoria justificativa reflexiva sobre el proceso creativo desarrollado.</p>\n<p>Este recurso se comparte bajo licencia Creative Commons Reconocimiento-NoComercial-Compartir Igual 4.0 Internacional (CC BY-NC-SA 4.0).</p>\n<p>Esto permite compartir y adaptar el material siempre que:</p>\n<p>Se reconozca la autoría.<br />No exista un uso comercial.<br />Las obras derivadas se compartan bajo la misma licencia.</p>\n<p><a href=\"https://drive.google.com/file/d/1ne2JFBTUDZGON-rE0urJqfx2idl4Excu/view?usp=sharing\" title=\"\">Archivo descargable y editable</a></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+</odeNavStructures>
+</ode>
